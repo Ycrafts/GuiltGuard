@@ -1,0 +1,38 @@
+# Compiled output
+out
+*.vsix
+
+# Dependencies
+node_modules
+
+# Testing
+.vscode-test/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE (keep .vscode/launch.json and tasks.json for development)
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+
+# Vercel backend (deployed separately)
+vercel-backend/
+
+# Build artifacts
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.temp
+.cache/

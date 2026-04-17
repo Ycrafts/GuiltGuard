@@ -1,0 +1,111 @@
+{
+    "name": "guiltguard",
+    "displayName": "GuiltGuard",
+    "description": "Productive pause + skill reinforcement during AI code generation",
+    "version": "0.1.0",
+    "publisher": "YOUR_PUBLISHER_ID",
+    "author": {
+        "name": "Your Name"
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/YOUR_USERNAME/GuiltGuard"
+    },
+    "bugs": {
+        "url": "https://github.com/YOUR_USERNAME/GuiltGuard/issues"
+    },
+    "homepage": "https://github.com/YOUR_USERNAME/GuiltGuard#readme",
+    "icon": "icon.png",
+    "galleryBanner": {
+        "color": "#1e1e1e",
+        "theme": "dark"
+    },
+    "keywords": [
+        "ai",
+        "learning",
+        "quiz",
+        "code-challenge",
+        "education",
+        "cursor",
+        "productivity"
+    ],
+    "engines": {
+        "vscode": "^1.90.0"
+    },
+    "categories": [
+        "Education",
+        "Other"
+    ],
+    "activationEvents": [
+        "onStartupFinished"
+    ],
+    "main": "./out/extension.js",
+    "contributes": {
+        "commands": [
+            {
+                "command": "guiltguard.startChallenge",
+                "title": "GuiltGuard: Start Challenge"
+            },
+            {
+                "command": "guiltguard.testDetector",
+                "title": "GuiltGuard: Test AI Detector"
+            }
+        ],
+        "configuration": {
+            "title": "GuiltGuard",
+            "properties": {
+                "guiltguard.enabled": {
+                    "type": "boolean",
+                    "default": true,
+                    "description": "Enable/disable GuiltGuard"
+                },
+                "guiltguard.challengeTypes": {
+                    "type": "array",
+                    "items": {
+                        "type": "string",
+                        "enum": [
+                            "quiz",
+                            "code",
+                            "flow",
+                            "hygiene"
+                        ]
+                    },
+                    "default": [
+                        "quiz",
+                        "code",
+                        "flow"
+                    ],
+                    "description": "Preferred challenge types"
+                },
+                "guiltguard.difficulty": {
+                    "type": "string",
+                    "enum": [
+                        "beginner",
+                        "intermediate",
+                        "advanced"
+                    ],
+                    "default": "intermediate",
+                    "description": "Challenge difficulty level"
+                }
+            }
+        }
+    },
+    "scripts": {
+        "vscode:prepublish": "npm run compile",
+        "compile": "tsc -p ./",
+        "watch": "tsc -watch -p ./",
+        "lint": "eslint src --ext ts",
+        "package": "vsce package",
+        "publish": "vsce publish"
+    },
+    "devDependencies": {
+        "@types/node": "^20.x",
+        "@types/vscode": "^1.90.0",
+        "@typescript-eslint/eslint-plugin": "^8.x",
+        "@typescript-eslint/parser": "^8.x",
+        "@vscode/vsce": "^2.22.0",
+        "eslint": "^9.x",
+        "typescript": "^5.3.0"
+    }
+}

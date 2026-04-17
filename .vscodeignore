@@ -1,0 +1,46 @@
+# Source files (only include compiled output)
+src/**
+tsconfig.json
+eslint.config.mjs
+
+# Tests
+.vscode-test/**
+
+# Build files
+**/*.map
+*.vsix
+
+# Dependencies (bundled separately)
+node_modules/**
+
+# Git
+.git/**
+.gitignore
+.gitattributes
+
+# CI/CD
+.github/**
+
+# Documentation (keep README, LICENSE, CHANGELOG)
+PUBLISHING.md
+QUICK_PUBLISH_GUIDE.md
+
+# Vercel backend
+vercel-backend/**
+
+# IDE
+.vscode/**
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/**
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Misc
+*.vsix
+.cache/**
